@@ -1,4 +1,4 @@
-Simple-Multi-Page-Website
+Multi-Page-Website
 ---
 
 ## Description
