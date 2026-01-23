@@ -1,4 +1,4 @@
-Multi-Page-Website/Portfolio
+Multi-Page-Website-Portfolio
 ---
 
 ## Description
@@ -6,7 +6,7 @@ This is a multi-page personal portfolio website that includes multiple HTML page
 
 ---
 ## Live Demo 
-Link: 
+Link: https://multi-page-website-portfolio.netlify.app/
 
 ---
 
