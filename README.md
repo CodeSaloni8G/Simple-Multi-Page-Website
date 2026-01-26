@@ -6,7 +6,7 @@ This is a multi-page personal portfolio website that includes multiple HTML page
 
 ---
 ## Live Demo 
-Link: https://multi-page-website-portfolio.netlify.app/
+- Link: https://multi-page-website-portfolio.netlify.app/
 
 ---
 
@@ -18,7 +18,7 @@ Link: https://multi-page-website-portfolio.netlify.app/
 
 ---
 
-## ✨ Features
+## Features
 - Multi-page navigation system
 - Consistent layout across all pages
 - Active navigation link highlighting
@@ -29,7 +29,7 @@ Link: https://multi-page-website-portfolio.netlify.app/
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - HTML5
 - CSS3
 - Font Awesome
